@@ -21,3 +21,4 @@ The loop filter is a low-pass filter that filters the output of the phase detect
 The VCO is an oscillator whose output frequency is controlled by a DC voltage input. The output frequency of the VCO is proportional to the input voltage from the loop filter.
 
 ## Phase Locked loop in FPGA
+PLL's are used in FPGA's to increase the frequency of the Clock signal.
