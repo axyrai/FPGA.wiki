@@ -22,3 +22,9 @@ The VCO is an oscillator whose output frequency is controlled by a DC voltage in
 
 ## Phase Locked loop in FPGA
 PLL's are used in FPGA's to increase the frequency of the Clock signal.
+
+![pll-as-freq-div](https://user-images.githubusercontent.com/107136628/230268548-c019c1b3-e801-4e29-be9b-955dc2e0e83c.jpg)
+
+[Frequency divider](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Edge-triggering#frequency-divider)
+
+
