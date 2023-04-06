@@ -29,7 +29,7 @@ Suppose we have a clock signal of 12MHz and want to multiply it.
 Clock 12 MHz is given as Reference signal at point A.
 Initially the output of VCO will be 12MHz at point B and will be sent as a feedback.
 In the feedback circuit a Frequency divider is used.
-[Frequency divider](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Edge-triggering#frequency-divider) Click for more info
+[Click for more info](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Edge-triggering#frequency-divider)
 The frequency divider will divide the frequency, In this case by a factor of 4. Clock of 3MHz will be given as input to the Phase detector at point C.
 Now the Phase detector that will compare both the signals and give the output.
 This is where the VCO will multiply the clock by a factor of 4 to match signal at A with signal at C.
