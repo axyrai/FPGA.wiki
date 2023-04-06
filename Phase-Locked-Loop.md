@@ -25,6 +25,13 @@ PLL's are used in FPGA's to increase the frequency of the Clock signal.
 
 ![pll-as-freq-div](https://user-images.githubusercontent.com/107136628/230268548-c019c1b3-e801-4e29-be9b-955dc2e0e83c.jpg)
 
-[Frequency divider](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Edge-triggering#frequency-divider)
+Suppose we have a clock signal of 12MHz and want to multiply it.
+Clock 12 MHz is given as Reference signal at point A.
+Initially the output of VCO will be 12MHz at point B and will be sent as a feedback.
+In the feedback circuit a Frequency divider is used.
+[Frequency divider](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Edge-triggering#frequency-divider) Click for more info
+The frequency divider will divide the frequency, In this case by a factor of 4. Clock of 3MHz will be given as input to the Phase detector at point C.
+Now the Phase detector that will compare both the signals and give the output.
+This is where the VCO will multiply the clock by a factor of 4 to match signal at A with signal at C.
 
 
